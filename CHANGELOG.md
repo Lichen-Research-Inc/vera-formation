@@ -2,6 +2,11 @@
 
 All notable changes to vera-formation will be documented in this file. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning follows [SemVer 2.0](https://semver.org/).
 
+## [0.1.1] — 2026-04-26
+
+### Fixed
+- `requires-python` lowered from `>=3.10` to `>=3.9` after Mac dogfood smoke uncovered Xcode-Python 3.9 install refusal. Source code is 3.9-compatible (uses `from __future__ import annotations` for lazy-evaluated dict[str,Any] generic syntax in function args). Found by NEX during VER-1322 Mac-side migration validation.
+
 ## [0.1.0] — 2026-04-26
 
 ### Added
