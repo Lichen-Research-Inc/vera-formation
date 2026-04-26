@@ -8,7 +8,7 @@ notify: high-level send wrapper with platform-aware delivery.
 hookify_guard: parity-fanout warning for single-target Trinity sends (Vigil RFI 2026-04-26).
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from vera_formation.atr import ATR
 from vera_formation.notify import notify
